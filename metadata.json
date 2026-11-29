@@ -1,0 +1,6 @@
+{
+  "name": "Peluncur Aplikasi",
+  "description": "Peluncur aplikasi layar penutup yang stabil dan ringan untuk OPPO Find N3 Flip di Android 17 dan ColorOS 17.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
